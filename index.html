@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sviatoslav Karpetskyy — Junior Backend Developer</title>
+  <meta name="description" content="Portfolio of Sviatoslav Karpetskyy, Junior Backend Developer focused on Python, Flask, SQL, PostgreSQL/pgvector, RAG, and AI agents.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="container nav">
+      <a href="#top" class="logo">SK<span class="accent">.</span></a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#stack">Tech Stack</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero container">
+      <p class="eyebrow">Junior Backend Developer</p>
+      <h1>Hi, I'm Sviatoslav Karpetskyy</h1>
+      <p class="hero-text">
+        I build Python web applications backed by relational and vector databases,
+        and integrate practical RAG pipelines and local AI agents.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">View FitLog AI</a>
+        <a href="https://github.com/karpetskyysvitoslav-ux" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">GitHub Profile</a>
+      </div>
+    </section>
+
+    <section id="about" class="section container">
+      <h2>About</h2>
+      <p class="section-text">
+        I am focused on backend development with Python and Flask, designing clean data
+        storage with SQLite and PostgreSQL, and working with semantic search using
+        <code>pgvector</code> and local Ollama models. I care about readable code,
+        structured tests, prompt security, and clear project documentation.
+      </p>
+    </section>
+
+    <section id="stack" class="section container">
+      <h2>Tech Stack</h2>
+      <div class="grid grid-4">
+        <div class="card">
+          <h3>Backend</h3>
+          <ul>
+            <li>Python</li>
+            <li>Flask</li>
+            <li>Automated testing</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Databases</h3>
+          <ul>
+            <li>SQLite</li>
+            <li>PostgreSQL</li>
+            <li>pgvector</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>AI &amp; LLM</h3>
+          <ul>
+            <li>RAG pipelines</li>
+            <li>Ollama (qwen3:4b-instruct, embeddinggemma)</li>
+            <li>AI agents &amp; prompt hardening</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Tools</h3>
+          <ul>
+            <li>Git &amp; GitHub</li>
+            <li>Pull Request workflow</li>
+            <li>VS Code</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section container">
+      <h2>Featured Project</h2>
+      <article class="project-card">
+        <div class="project-header">
+          <div>
+            <p class="project-label">Web App &middot; RAG &middot; AI Agent</p>
+            <h3>FitLog AI — Workout Journal</h3>
+          </div>
+          <span class="license-pill">MIT License</span>
+        </div>
+
+        <p class="project-desc">
+          A workout journal web application built with Flask, SQLite, PostgreSQL/pgvector RAG,
+          and a local Ollama AI agent for logging trainings and querying workout knowledge.
+        </p>
+
+        <ul class="project-highlights">
+          <li>Workout logging and management through a Python &amp; Flask backend with SQLite persistence.</li>
+          <li>Semantic search / RAG pipeline powered by PostgreSQL, <code>pgvector</code>, and local <code>embeddinggemma</code> embeddings.</li>
+          <li>Local AI agent workflow powered by <code>qwen3:4b-instruct</code> via Ollama.</li>
+          <li>Hardened prompts against prompt injection using XML tags, plus structured tests and architecture docs.</li>
+        </ul>
+
+        <div class="tags">
+          <span>Python</span>
+          <span>Flask</span>
+          <span>SQLite</span>
+          <span>PostgreSQL</span>
+          <span>pgvector</span>
+          <span>Ollama</span>
+          <span>RAG</span>
+          <span>AI Agent</span>
+        </div>
+
+        <div class="project-links">
+          <a href="https://github.com/karpetskyysvitoslav-ux/workout-journal" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Source Code</a>
+          <a href="https://github.com/karpetskyysvitoslav-ux/workout-journal/blob/main/docs/architecture.png" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">Architecture Diagram</a>
+        </div>
+
+        <div class="gallery">
+          <figure>
+            <a href="https://raw.githubusercontent.com/karpetskyysvitoslav-ux/workout-journal/main/docs/screenshots/main.png" target="_blank" rel="noopener noreferrer">
+              <img src="https://raw.githubusercontent.com/karpetskyysvitoslav-ux/workout-journal/main/docs/screenshots/main.png" alt="FitLog AI main interface">
+            </a>
+            <figcaption>Main workout journal interface</figcaption>
+          </figure>
+          <figure>
+            <a href="https://raw.githubusercontent.com/karpetskyysvitoslav-ux/workout-journal/main/docs/screenshots/rag.png" target="_blank" rel="noopener noreferrer">
+              <img src="https://raw.githubusercontent.com/karpetskyysvitoslav-ux/workout-journal/main/docs/screenshots/rag.png" alt="FitLog AI RAG search">
+            </a>
+            <figcaption>RAG semantic search</figcaption>
+          </figure>
+          <figure>
+            <a href="https://raw.githubusercontent.com/karpetskyysvitoslav-ux/workout-journal/main/docs/screenshots/agent-workouts.png" target="_blank" rel="noopener noreferrer">
+              <img src="https://raw.githubusercontent.com/karpetskyysvitoslav-ux/workout-journal/main/docs/screenshots/agent-workouts.png" alt="FitLog AI agent workouts view">
+            </a>
+            <figcaption>AI agent workout assistant</figcaption>
+          </figure>
+        </div>
+      </article>
+    </section>
+
+    <section id="contact" class="section container">
+      <h2>Contact</h2>
+      <p class="section-text">
+        Explore my repositories, project documentation, and code directly on GitHub.
+      </p>
+      <div class="hero-actions">
+        <a href="https://github.com/karpetskyysvitoslav-ux" class="btn btn-primary" target="_blank" rel="noopener noreferrer">github.com/karpetskyysvitoslav-ux</a>
+        <a href="https://github.com/karpetskyysvitoslav-ux/workout-journal" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">FitLog AI Repository</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Sviatoslav Karpetskyy &middot; Hosted on GitHub Pages</p>
+    </div>
+  </footer>
+</body>
+</html>
